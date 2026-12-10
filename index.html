@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Big flavor, made fresh. Order handcrafted burgers, crispy fries and more from BurgerHub.">
+  <title>BurgerHub — Big flavor. No compromises.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>🔥</span> Hungry? Get <strong>15% off</strong> your first order with code <b>FIRSTBITE</b></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BurgerHub home"><span class="brand-mark">B<span>H</span></span><span>Burger<span class="brand-light">Hub</span><small>BURGERS & GOOD TIMES</small></span></a>
+    <button class="mobile-menu-toggle icon-button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Our menu</a><a href="#deals">Deals</a><a href="#story">Our story</a><a href="#contact">Find us</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Search menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="cart-button" aria-label="Open shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span>Your order</span><b class="cart-count">0</b></button>
+    </div>
+  </header>
+  <div class="search-panel"><label for="site-search">Find your new favorite</label><input id="site-search" type="search" placeholder="Search burgers, fries, drinks..." autocomplete="off"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD. GOOD MOOD.</p>
+        <h1>Made for<br>the <em>crave.</em></h1>
+        <p class="hero-copy">Smashed fresh, stacked high, and always worth the napkin situation. Your next favorite burger is right here.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Order now <span>↗</span></a><a class="text-link" href="#story">Discover our story <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=75" alt=""><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=75" alt=""><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=80&q=75" alt=""></div><div><strong>4.9/5 <span class="stars">★★★★★</span></strong><small>Loved by 2,000+ burger fans</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div><img class="hero-burger" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=88" alt="Juicy double cheeseburger with fresh lettuce and tomato">
+        <div class="hero-sticker"><span>100%</span><small>HAPPY<br>BITES</small></div>
+        <div class="offer-card"><span class="offer-icon">✳</span><div><b>THE DOUBLE SMASH</b><small>Double the patty. Double the joy.</small></div><strong>$12<sup>.90</sup></strong></div>
+        <span class="hero-scribble">so good!</span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE <i>↓</i></span><span>FRESHLY MADE · ALWAYS</span></div>
+    </section>
+
+    <section class="categories section-wrap" aria-labelledby="categories-heading">
+      <div class="section-heading compact-heading"><div><p class="eyebrow">WHAT ARE YOU FEELING?</p><h2 id="categories-heading">Pick your <em>pleasure.</em></h2></div><a class="text-link" href="#menu">View full menu <span>→</span></a></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Beef"><span class="category-emoji">🍔</span><span><b>Beef burgers</b><small>Smash hits only</small></span><i>↗</i></button>
+        <button class="category-card" data-category="Chicken"><span class="category-emoji">🍗</span><span><b>Chicken</b><small>Crispy & juicy</small></span><i>↗</i></button>
+        <button class="category-card" data-category="Cheese"><span class="category-emoji">🧀</span><span><b>Cheese please</b><small>Extra melty</small></span><i>↗</i></button>
+        <button class="category-card" data-category="Sides"><span class="category-emoji">🍟</span><span><b>Golden sides</b><small>Fries & more</small></span><i>↗</i></button>
+        <button class="category-card" data-category="Drinks"><span class="category-emoji">🥤</span><span><b>Drinks</b><small>Make it a combo</small></span><i>↗</i></button>
+        <button class="category-card category-deal" data-category="Deals"><span class="category-emoji">⚡</span><span><b>Hot deals</b><small>Good things, less $</small></span><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="popular-section section-wrap" id="popular">
+      <div class="section-heading"><div><p class="eyebrow">THE CROWD PLEASERS</p><h2>Fan <em>favorites.</em></h2></div><p class="heading-note">The ones that keep you coming<br>back for just one more bite.</p></div>
+      <div class="popular-grid">
+        <article class="product-card" data-id="double-smash"><div class="product-image"><span class="product-tag">BEST SELLER</span><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85" alt="Double Smash burger"><button class="quick-add" data-quick-add="double-smash" aria-label="Quick add Double Smash">+</button></div><div class="product-info"><div class="product-name"><h3>Double Smash</h3><span class="rating">★ 4.9</span></div><p>Two smashed patties, melty American cheese, house sauce, pickles.</p><div class="product-bottom"><strong>$12.90</strong><div class="qty-control"><button data-qty="-1" aria-label="Decrease quantity">−</button><span>1</span><button data-qty="1" aria-label="Increase quantity">+</button></div></div><div class="product-badges"><span>🔥 Spicy option</span><span>Beef</span></div><button class="button button-dark add-button" data-add="double-smash">Add to order <span>+</span></button></div></article>
+        <article class="product-card" data-id="crispy-chicken"><div class="product-image"><span class="product-tag tag-new">CRUNCH TIME</span><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=85" alt="Crispy chicken burger"><button class="quick-add" data-quick-add="crispy-chicken" aria-label="Quick add Crispy Chicken">+</button></div><div class="product-info"><div class="product-name"><h3>Crispy Chicken</h3><span class="rating">★ 4.8</span></div><p>Buttermilk fried chicken, crunchy slaw, pickled onion, spicy mayo.</p><div class="product-bottom"><strong>$11.50</strong><div class="qty-control"><button data-qty="-1" aria-label="Decrease quantity">−</button><span>1</span><button data-qty="1" aria-label="Increase quantity">+</button></div></div><div class="product-badges"><span>🌶️ Medium heat</span><span>Chicken</span></div><button class="button button-dark add-button" data-add="crispy-chicken">Add to order <span>+</span></button></div></article>
+        <article class="product-card" data-id="garden-party"><div class="product-image"><span class="product-tag tag-green">PLANT POWER</span><img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=700&q=85" alt="Veggie burger with lettuce and tomato"><button class="quick-add" data-quick-add="garden-party" aria-label="Quick add Garden Party">+</button></div><div class="product-info"><div class="product-name"><h3>Garden Party</h3><span class="rating">★ 4.7</span></div><p>Our juicy house veggie patty, avocado, sprouts, green goddess.</p><div class="product-bottom"><strong>$10.90</strong><div class="qty-control"><button data-qty="-1" aria-label="Decrease quantity">−</button><span>1</span><button data-qty="1" aria-label="Increase quantity">+</button></div></div><div class="product-badges"><span>🌱 Vegetarian</span><span>Veggie</span></div><button class="button button-dark add-button" data-add="garden-party">Add to order <span>+</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">ALL THE GOOD STUFF</p><h2>The full <em>menu.</em></h2></div><label class="menu-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="menu-search" type="search" placeholder="Search the menu..." aria-label="Search menu"></label></div>
+      <div class="filter-row" role="group" aria-label="Filter menu by category"><button class="filter-chip active" data-filter="All">All items</button><button class="filter-chip" data-filter="Beef">Beef</button><button class="filter-chip" data-filter="Chicken">Chicken</button><button class="filter-chip" data-filter="Cheese">Cheese</button><button class="filter-chip" data-filter="Sides">Sides</button><button class="filter-chip" data-filter="Drinks">Drinks</button><button class="filter-chip" data-filter="Deals">Deals</button></div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      <p class="empty-menu" hidden>No bites found. Try another search or category.</p>
+    </section>
+
+    <section class="deals-section" id="deals">
+      <div class="deal-content"><p class="eyebrow">A LITTLE SOMETHING EXTRA</p><h2>Good things<br>come in <em>twos.</em></h2><p>Two Double Smashes, golden fries to share, and two cold drinks. That's date night sorted.</p><div class="deal-price"><strong>$24<sup>.90</sup></strong><span><s>$32.70</s><br>YOU SAVE $7.80</span></div><a class="button button-primary" href="#menu" data-deal-filter>Get the duo deal <span>↗</span></a></div>
+      <div class="deal-art"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1000&q=85" alt="Burger and fries meal deal"><div class="deal-sticker"><span>−24%</span><small>MORE BITE<br>LESS PRICE</small></div><div class="deal-count"><span>THIS WEEK'S SPECIAL</span><b id="countdown">00 : 00 : 00 : 00</b><small>days&nbsp; hrs&nbsp; min&nbsp; sec</small></div></div>
+    </section>
+
+    <section class="benefits-section section-wrap" id="story"><div class="section-heading"><div><p class="eyebrow">IT'S WHAT'S INSIDE THAT COUNTS</p><h2>Good food, <em>good people.</em></h2></div><p class="heading-note">We believe a great burger can<br>turn any day around.</p></div>
+      <div class="benefit-grid"><article><span>🥬</span><h3>Fresh, always</h3><p>Real ingredients, prepped fresh every single morning. No shortcuts, no freezer surprises.</p></article><article><span>🛵</span><h3>Fast to your door</h3><p>Hot, fresh, and at your doorstep in about 30 minutes. Track your cravings all the way.</p></article><article><span>✨</span><h3>Ridiculously tasty</h3><p>House-made sauces, perfectly smashed patties, and the kind of flavor you remember.</p></article><article><span>🧡</span><h3>Good value, always</h3><p>Big flavor shouldn't mean big spend. Honest portions and prices that make you smile.</p></article></div>
+    </section>
+
+    <section class="reviews-section"><div class="reviews-inner"><div class="reviews-intro"><p class="eyebrow">DON'T JUST TAKE OUR WORD</p><h2>Love at<br>first <em>bite.</em></h2><div class="review-controls"><button class="review-prev" aria-label="Previous review">←</button><button class="review-next" aria-label="Next review">→</button></div></div><div class="review-card"><div class="review-stars">★★★★★</div><blockquote id="review-quote">“The Double Smash is genuinely one of the best burgers I've ever had. That sauce? I dream about it.”</blockquote><div class="review-person"><img id="review-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=75" alt=""><div><b id="review-name">Maya R.</b><small id="review-detail">Local burger enthusiast · 2 days ago</small></div><span class="review-verified">✓ VERIFIED CUSTOMER</span></div><div class="review-pagination"><span id="review-index">01</span><i></i><span>03</span></div></div></div></section>
+
+    <section class="gallery-section section-wrap"><div class="section-heading"><div><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Made to be <em>shared.</em></h2></div><a class="text-link" href="https://instagram.com" target="_blank" rel="noreferrer">@burgerhub <span>↗</span></a></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Freshly made cheeseburger"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80" alt="Crispy golden french fries"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80" alt="Burger served with sides"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80" alt="Classic burger stacked high"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80" alt="Crispy chicken burger"></div></section>
+
+    <section class="contact-section section-wrap" id="contact"><div class="contact-details"><p class="eyebrow">COME SAY HEY</p><h2>We saved<br>you a <em>seat.</em></h2><div class="detail-block"><span>📍</span><p><b>Find our spot</b><br>48 Market Street, Downtown<br>Brooklyn, NY 11201</p></div><div class="detail-block"><span>🕒</span><p><b>Come hungry</b><br>Mon–Thu: 11am – 10pm<br>Fri–Sun: 11am – 11pm</p></div><div class="detail-block"><span>☎</span><p><b>Give us a ring</b><br><a href="tel:+17185550148">(718) 555-0148</a></p></div></div><form class="contact-form"><p class="eyebrow">GOT A QUESTION?</p><h3>Drop us a line.</h3><label>Your name<input name="name" required placeholder="What should we call you?"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>Your message<textarea name="message" rows="3" required placeholder="Tell us what's on your mind..."></textarea></label><button class="button button-primary" type="submit">Send message <span>↗</span></button></form></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">B<span>H</span></span><span>Burger<span class="brand-light">Hub</span><small>BURGERS & GOOD TIMES</small></span></a><p>Big flavor. No compromises.<br>Made with a whole lot of love. <span>♥</span></p><div class="footer-social"><a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer">ig</a><a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noreferrer">tk</a><a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noreferrer">fb</a></div><small class="copyright">© 2025 BurgerHub. All burgers reserved.</small></footer>
+
+  <div class="drawer-backdrop"></div><aside class="cart-drawer" aria-label="Shopping cart" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">YOUR ORDER</p><h2>Good choice.</h2></div><button class="close-drawer icon-button" aria-label="Close cart">×</button></div><div class="cart-items"></div><div class="cart-empty"><span>🍔</span><h3>Your cart is hungry.</h3><p>Let's fix that. Add something delicious.</p><button class="button button-dark continue-shopping">Explore the menu <span>↗</span></button></div><div class="cart-summary"><div class="promo-row"><input class="promo-input" type="text" placeholder="Promo code"><button class="apply-promo">Apply</button></div><p class="promo-message" aria-live="polite"></p><div class="summary-line"><span>Subtotal</span><b class="cart-subtotal">$0.00</b></div><div class="summary-line discount-line" hidden><span>Discount</span><b class="cart-discount">−$0.00</b></div><div class="summary-line"><span>Delivery</span><b class="cart-delivery">Calculated at checkout</b></div><div class="summary-line total-line"><span>Total</span><b class="cart-total">$0.00</b></div><button class="button button-primary checkout-button">Checkout <span>↗</span></button><small>Secure checkout · Free delivery over $30</small></div></aside>
+  <div class="modal-backdrop"></div><section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true"><button class="close-modal icon-button" aria-label="Close checkout">×</button><div class="checkout-form-wrap"><p class="eyebrow">ALMOST THERE</p><h2 id="checkout-title">Let's get you <em>fed.</em></h2><form class="checkout-form"><label>Full name<input name="customerName" required autocomplete="name" placeholder="Your name"></label><label>Phone number<input name="phone" type="tel" required autocomplete="tel" placeholder="(555) 000-0000"></label><fieldset><legend>How would you like it?</legend><label class="radio-option"><input type="radio" name="fulfillment" value="Delivery" checked> Delivery</label><label class="radio-option"><input type="radio" name="fulfillment" value="Pickup"> Pickup</label></fieldset><label class="address-field">Delivery address<input name="address" required autocomplete="street-address" placeholder="Street address, city, ZIP"></label><label>Order notes <span class="optional">(optional)</span><textarea name="notes" rows="2" placeholder="Anything we should know?"></textarea></label><button class="button button-primary place-order" type="submit">Place order <span>↗</span></button><small class="checkout-disclaimer">Demo checkout: no payment is collected or order sent to the restaurant.</small></form></div><div class="order-confirmation" hidden><span class="confirmation-icon">✓</span><p class="eyebrow">ORDER SUMMARY</p><h2>You're in for<br>a <em>treat.</em></h2><p class="confirmation-copy"></p><div class="confirmation-summary"></div><button class="button button-primary done-order">Back to BurgerHub <span>↗</span></button></div></section>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
